@@ -26,7 +26,7 @@ console.log(sumOfTheProduct)
 
 // is all product instock
 const checkInStock = products
-.every(({stock}) =>stock === 0) 
+.every(({stock}) =>stock > 0) 
 const result = checkInStock ? 'all available' : 'some out of stock'
 console.log(result)
 
